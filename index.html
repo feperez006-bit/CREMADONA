@@ -1,0 +1,233 @@
+<!-- Fernando Perez Jimenez -->
+<!--Programacion y desarrollo Web-->
+
+            <!-- ENTREGABLE 4 Y 5 -->
+<!--=============================================-->
+            <!-- ENTREGABLE 4-->
+<!--=============================================-->
+            <!-- 04 Diciembre 2026 -->
+<!--=============================================-->
+
+ <!DOCTYPE html>
+ <html lang="es">
+<head>
+   <!--Meta datos--> 
+    <meta charset="UTF-8">
+  <meta name="description" content="Desarrollo web de tienda de donas cremosas">
+  <meta name="author" content="Fernando Perez Jimenez">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Donas Cremosas / Cremona</title>
+
+<!--Enlaces para el tipo de letra-->
+
+<!--Enlaces para el estilo de los iconos-->
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<!--ENLACE PARA EL ESTILO, es decir el style.css-->
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<!--=============== INICIO DEL BODY ===============-->
+<body>
+
+<!--Encabezado y barra de navegacion-->
+<header class="site-header" id="inicio-pelucho">
+<!--Aqui va el logo de mi chuzo-->   
+<div class="container header-pelucho">
+      <a href="#inicio" class="logo-pelucho">
+        <img src="img/CREMONATRANSPARENTE.png" alt="Logo de Cremona">
+      </a>
+
+      <!--Aqui van las opciones de navegacion--> 
+ <nav class="main-nav" aria-label="Navegación principal">
+      <a class="main-nav__link" href="#inicio">Inicio</a>
+      <a class="main-nav__link" href="#Catálogo">Galería</a>
+      <a class="main-nav__link" href="#contacto">Contacto</a>
+    </nav>
+
+
+    <!-- MODAL para pantallas pequeñas -->
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="menu-toggle__line"></span>
+      <span class="menu-toggle__line"></span>
+    </button>
+</div>
+</header>
+
+<!-- Menú desplegable móvil. para el modal. -->
+  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+    <a href="#inicio">Inicio</a>
+    <a href="#Catálogo">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+<!--=============== Seccion Principal ===============-->
+<!-- hero1 -->
+<main>
+<section class="intro" aria-labelledby="intro-title" id="inicio">
+      <h1 class="intro-title" id="intro-title">LO MEJOR<br><span>DE TU DIA</span></h1>
+      <p class="intro-description">Descubre las mejores donas solo en cremona</p>
+    </section>
+    <section class="gallery" id="galeria" aria-label="Galería principal">
+
+<!--Seccion del hero: video y dos imagenes-->
+<!--Aqui va el video y las dos imagenes-->
+
+<!--  IMAGEN 1-->
+    <article class="media-card"> 
+        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
+<img
+          class="media-card__media media-card__image"
+          src="img/1.jpeg"
+          alt="Foto Donas Cremosas"
+          loading="lazy">
+
+
+
+
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <div class="media-card__content">
+          <p class="media-card__number"> Cremona</p>
+          <h2 class="media-card__title">DONAS<br>CREMOSAS</h2>
+          <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <!-- Video -->
+    <article class="media-card media-cardvideo" data-video-card>
+        <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
+        <video
+          class="media-card media-card-video"
+          data-hover-video
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Video de presentación">
+          <source src="img/cremona-video.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+
+
+
+
+        <!-- Capa oscura que permite leer el texto sobre el video -->
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <!-- Texto que aparece sobre el panel -->
+        <div class="media-card__content">
+          <p class="media-card__number"> Donas</p>
+          <h2 class="media-card__title">DONAS<br>QUE INSPIRAN</h2>
+          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
+        </div>
+
+
+
+
+        <!-- Control visible en pantallas táctiles y accesible con teclado -->
+        <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
+          <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶</span>
+          <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
+        </button>
+      </article>
+
+<!-- IMAGEN 2 -->
+    <article class="media-card">
+        <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
+        <img
+          class="media-card__media media-card__image"
+          src="img/3.jpeg"
+          alt="Fotografía que representa mis proyectos"
+          loading="lazy">
+
+
+
+
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <div class="media-card__content">
+          <p class="media-card__number">Donas</p>
+          <h2 class="media-card__title">Donas<br>Cremosas</h2>
+          <a class="media-card__link" href="#contacto">Ver productos <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+</section>
+
+</main>
+
+<!-- Seccion Footer -->
+<footer class="footer-CREMONA"
+<!-- logo del footer -->
+<div class="container footer-grid">
+    <!-- Logo -->
+    <div class="footer-logo">
+      <img src="img/CREMONATRANSPARENTE.png" alt="Fundación Pies con Cora" width="50" height="50"/>
+    </div>
+    <!-- Enlaces -->
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>QUÉ HACEMOS</h4>
+        <ul>
+          <li><a href="#noticias">Noticias</a></li> <!-- pendiente a enlazar-->
+          <li><a href="#proyectos">Proyectos</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col">
+        <h4>SUCURSALES</h4>
+        <ul>
+          <li><a href="#https://maps.app.goo.gl/P7gNXbfWMGjNQhSSA" target="_blank" rel="noopener noreferrer" >Interlomas</a></li>
+          <li><a href="#https://maps.app.goo.gl/Aj92geFYKE1KpFWUA" target="_blank" rel="noopener noreferrer" >Polanco</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col">
+        <h4>QUIÉNES SOMOS</h4>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#impacto">Historia</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+<!-- Redes sociales -->
+  <div class="footer-social">
+    <div class="container social-icons">
+      <a href="https://www.facebook.com/marketplace/?ref=app_tab" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/omar_mdna_28/?hl=es-la" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.youtube.com/@Cuidsito" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+      <a href="" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+     
+    </div>
+  </div>
+
+<!-- copyright -->
+  <div class="footer-bottom">
+      <div class="container">&copy; <span id="anio"></span> CREMONA</div>
+    </div>
+
+</footer>
+
+<!--Enlaces para el js de los iconos-->
+<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
