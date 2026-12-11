@@ -187,3 +187,62 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// Menu de hamburguesa cremona // 
+
+const MenuCremona = [
+    {
+      id: 1,
+      nombre: "Dona Cremosa Clasica",
+      categoria: "Donas",
+      imagen: "img/8.jpeg",
+      etiqueta: "Donas",
+      descripcion: "La clásica dona de crema pastelera, cubierta con azúcar glass y un toque de canela.",
+      precio: 45
+    },
+    {
+      id: 2,
+      nombre: "Malteada De Cajeta Original",
+      categoria: "Bebidas",
+      imagen: "img/9.jpeg",
+      etiqueta: "Bebidas",
+      descripcion: "Malteada de cajeta con helado de vainilla, cubierta con crema batida y un toque de canela.",
+      precio: 85
+    },
+    {
+      id: 3,
+      nombre: "Variedad de Donas Glaseadas",
+      categoria: "Donas",
+      imagen: "img/10.jpeg",
+      etiqueta: "Donas",
+      descripcion: "Una selección de donas glaseadas con sabores variados.",
+      precio: 45
+    },
+    {
+      id: 4,
+      nombre: "Variedad Donas De Temporada",
+      categoria: "Donas",
+      imagen: "img/11.jpeg",
+      etiqueta: "Donas",
+      descripcion: "Una selección de donas de temporada con sabores especiales.",
+      precio: 45
+    },
+    {
+      id: 5,
+      nombre: "Dona Clasica Navideña",
+      categoria: "Donas",
+      imagen: "img/12.jpeg",
+      etiqueta: "Donas",
+      descripcion: "La clásica dona de crema pastelera, cubierta con azúcar glass y un toque de canela.",
+      precio: 45
+    },
+    {
+      id: 6,
+      nombre: "Dona con Chocolate Caliente",
+      categoria: "Donas",
+      imagen: "img/15.jpeg",
+      etiqueta: "Donas",
+      descripcion: "La clásica dona acompañada de un chocolate caliente, perfecta para los días fríos.",
+      precio: 105
+    },
+  ];
